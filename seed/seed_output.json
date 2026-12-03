@@ -1,0 +1,1067 @@
+{
+  "hapi_base_url": "http://localhost:8080/fhir",
+  "doctors": {
+    "doc-1": {
+      "practitioner_id": "1000",
+      "name": "Dr. Anika Patel",
+      "specialty": "Family medicine",
+      "schedule_id": "1003"
+    },
+    "doc-2": {
+      "practitioner_id": "1001",
+      "name": "Dr. Daniel Okafor",
+      "specialty": "Pediatrics",
+      "schedule_id": "1004"
+    },
+    "doc-3": {
+      "practitioner_id": "1002",
+      "name": "Dr. Grace Kim",
+      "specialty": "Dermatology",
+      "schedule_id": "1005"
+    }
+  },
+  "patients": {
+    "MRN-1001": {
+      "patient_id": "1102",
+      "name": "Maria Lopez",
+      "birthDate": "1985-03-03"
+    },
+    "MRN-1002": {
+      "patient_id": "1103",
+      "name": "Maria Lopez",
+      "birthDate": "1985-03-03"
+    },
+    "MRN-1003": {
+      "patient_id": "1104",
+      "name": "Wei Chen",
+      "birthDate": "1979-11-21"
+    },
+    "MRN-1004": {
+      "patient_id": "1105",
+      "name": "Aaliyah Johnson",
+      "birthDate": "1992-06-14"
+    },
+    "MRN-1005": {
+      "patient_id": "1106",
+      "name": "James Smith",
+      "birthDate": "1968-02-09"
+    },
+    "MRN-1006": {
+      "patient_id": "1107",
+      "name": "Sofia Garcia",
+      "birthDate": "2001-09-30"
+    },
+    "MRN-1007": {
+      "patient_id": "1108",
+      "name": "Minh Nguyen",
+      "birthDate": "1988-12-05"
+    },
+    "MRN-1008": {
+      "patient_id": "1109",
+      "name": "Olivia Brown",
+      "birthDate": "1975-04-18"
+    },
+    "MRN-1009": {
+      "patient_id": "1110",
+      "name": "Arjun Singh",
+      "birthDate": "1995-07-22"
+    },
+    "MRN-1010": {
+      "patient_id": "1111",
+      "name": "Emma Williams",
+      "birthDate": "1983-10-11"
+    },
+    "MRN-1011": {
+      "patient_id": "1112",
+      "name": "Michael Davis",
+      "birthDate": "1959-01-27"
+    },
+    "MRN-1012": {
+      "patient_id": "1113",
+      "name": "Lucia Rodriguez",
+      "birthDate": "1990-08-08"
+    },
+    "MRN-1013": {
+      "patient_id": "1114",
+      "name": "Omar Ali",
+      "birthDate": "1987-03-15"
+    },
+    "MRN-1014": {
+      "patient_id": "1115",
+      "name": "Ava Miller",
+      "birthDate": "2005-05-02"
+    },
+    "MRN-1015": {
+      "patient_id": "1116",
+      "name": "Ethan Wilson",
+      "birthDate": "1972-12-19"
+    },
+    "MRN-1016": {
+      "patient_id": "1117",
+      "name": "Chloe Moore",
+      "birthDate": "1998-02-25"
+    },
+    "MRN-1017": {
+      "patient_id": "1118",
+      "name": "Noah Taylor",
+      "birthDate": "1965-06-30"
+    },
+    "MRN-1018": {
+      "patient_id": "1119",
+      "name": "Mia Anderson",
+      "birthDate": "1981-09-09"
+    },
+    "MRN-1019": {
+      "patient_id": "1120",
+      "name": "Liam Thomas",
+      "birthDate": "1993-11-03"
+    },
+    "MRN-1020": {
+      "patient_id": "1121",
+      "name": "Zoe Jackson",
+      "birthDate": "1977-07-07"
+    },
+    "MRN-1021": {
+      "patient_id": "1122",
+      "name": "Lucas White",
+      "birthDate": "2000-01-16"
+    },
+    "MRN-1022": {
+      "patient_id": "1123",
+      "name": "Grace Harris",
+      "birthDate": "1969-10-24"
+    },
+    "MRN-1023": {
+      "patient_id": "1124",
+      "name": "Daniel Martin",
+      "birthDate": "1984-04-04"
+    },
+    "MRN-1024": {
+      "patient_id": "1125",
+      "name": "Isabella Thompson",
+      "birthDate": "1996-03-28"
+    },
+    "MRN-1025": {
+      "patient_id": "1126",
+      "name": "Diego Martinez",
+      "birthDate": "1989-08-19"
+    },
+    "MRN-1026": {
+      "patient_id": "1127",
+      "name": "Hannah Robinson",
+      "birthDate": "1974-12-12"
+    },
+    "MRN-1027": {
+      "patient_id": "1128",
+      "name": "Benjamin Clark",
+      "birthDate": "1962-05-21"
+    },
+    "MRN-1028": {
+      "patient_id": "1129",
+      "name": "Priya Lewis",
+      "birthDate": "1991-01-30"
+    },
+    "MRN-1029": {
+      "patient_id": "1130",
+      "name": "Samuel Walker",
+      "birthDate": "2003-06-06"
+    },
+    "MRN-1030": {
+      "patient_id": "1131",
+      "name": "Fatima Hall",
+      "birthDate": "1986-09-17"
+    }
+  },
+  "slots": [
+    {
+      "slot_id": "1006",
+      "key": "slot-doc-1-20261204T0900",
+      "doctor": "doc-1",
+      "start": "2026-12-04T09:00:00-05:00",
+      "end": "2026-12-04T09:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1007",
+      "key": "slot-doc-1-20261204T0930",
+      "doctor": "doc-1",
+      "start": "2026-12-04T09:30:00-05:00",
+      "end": "2026-12-04T10:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1008",
+      "key": "slot-doc-1-20261204T1000",
+      "doctor": "doc-1",
+      "start": "2026-12-04T10:00:00-05:00",
+      "end": "2026-12-04T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1009",
+      "key": "slot-doc-1-20261204T1030",
+      "doctor": "doc-1",
+      "start": "2026-12-04T10:30:00-05:00",
+      "end": "2026-12-04T11:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1010",
+      "key": "slot-doc-1-20261204T1100",
+      "doctor": "doc-1",
+      "start": "2026-12-04T11:00:00-05:00",
+      "end": "2026-12-04T11:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1011",
+      "key": "slot-doc-1-20261204T1130",
+      "doctor": "doc-1",
+      "start": "2026-12-04T11:30:00-05:00",
+      "end": "2026-12-04T12:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1012",
+      "key": "slot-doc-1-20261204T1200",
+      "doctor": "doc-1",
+      "start": "2026-12-04T12:00:00-05:00",
+      "end": "2026-12-04T12:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1013",
+      "key": "slot-doc-1-20261204T1230",
+      "doctor": "doc-1",
+      "start": "2026-12-04T12:30:00-05:00",
+      "end": "2026-12-04T13:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1014",
+      "key": "slot-doc-1-20261204T1300",
+      "doctor": "doc-1",
+      "start": "2026-12-04T13:00:00-05:00",
+      "end": "2026-12-04T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1015",
+      "key": "slot-doc-1-20261204T1330",
+      "doctor": "doc-1",
+      "start": "2026-12-04T13:30:00-05:00",
+      "end": "2026-12-04T14:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1016",
+      "key": "slot-doc-1-20261204T1400",
+      "doctor": "doc-1",
+      "start": "2026-12-04T14:00:00-05:00",
+      "end": "2026-12-04T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1017",
+      "key": "slot-doc-1-20261204T1430",
+      "doctor": "doc-1",
+      "start": "2026-12-04T14:30:00-05:00",
+      "end": "2026-12-04T15:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1018",
+      "key": "slot-doc-1-20261204T1500",
+      "doctor": "doc-1",
+      "start": "2026-12-04T15:00:00-05:00",
+      "end": "2026-12-04T15:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1019",
+      "key": "slot-doc-1-20261204T1530",
+      "doctor": "doc-1",
+      "start": "2026-12-04T15:30:00-05:00",
+      "end": "2026-12-04T16:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1020",
+      "key": "slot-doc-1-20261204T1600",
+      "doctor": "doc-1",
+      "start": "2026-12-04T16:00:00-05:00",
+      "end": "2026-12-04T16:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1021",
+      "key": "slot-doc-1-20261204T1630",
+      "doctor": "doc-1",
+      "start": "2026-12-04T16:30:00-05:00",
+      "end": "2026-12-04T17:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1022",
+      "key": "slot-doc-1-20261205T0900",
+      "doctor": "doc-1",
+      "start": "2026-12-05T09:00:00-05:00",
+      "end": "2026-12-05T09:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1023",
+      "key": "slot-doc-1-20261205T0930",
+      "doctor": "doc-1",
+      "start": "2026-12-05T09:30:00-05:00",
+      "end": "2026-12-05T10:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1024",
+      "key": "slot-doc-1-20261205T1000",
+      "doctor": "doc-1",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1025",
+      "key": "slot-doc-1-20261205T1030",
+      "doctor": "doc-1",
+      "start": "2026-12-05T10:30:00-05:00",
+      "end": "2026-12-05T11:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1026",
+      "key": "slot-doc-1-20261205T1100",
+      "doctor": "doc-1",
+      "start": "2026-12-05T11:00:00-05:00",
+      "end": "2026-12-05T11:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1027",
+      "key": "slot-doc-1-20261205T1130",
+      "doctor": "doc-1",
+      "start": "2026-12-05T11:30:00-05:00",
+      "end": "2026-12-05T12:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1028",
+      "key": "slot-doc-1-20261205T1200",
+      "doctor": "doc-1",
+      "start": "2026-12-05T12:00:00-05:00",
+      "end": "2026-12-05T12:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1029",
+      "key": "slot-doc-1-20261205T1230",
+      "doctor": "doc-1",
+      "start": "2026-12-05T12:30:00-05:00",
+      "end": "2026-12-05T13:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1030",
+      "key": "slot-doc-1-20261205T1300",
+      "doctor": "doc-1",
+      "start": "2026-12-05T13:00:00-05:00",
+      "end": "2026-12-05T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1031",
+      "key": "slot-doc-1-20261205T1330",
+      "doctor": "doc-1",
+      "start": "2026-12-05T13:30:00-05:00",
+      "end": "2026-12-05T14:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1032",
+      "key": "slot-doc-1-20261205T1400",
+      "doctor": "doc-1",
+      "start": "2026-12-05T14:00:00-05:00",
+      "end": "2026-12-05T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1033",
+      "key": "slot-doc-1-20261205T1430",
+      "doctor": "doc-1",
+      "start": "2026-12-05T14:30:00-05:00",
+      "end": "2026-12-05T15:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1034",
+      "key": "slot-doc-1-20261205T1500",
+      "doctor": "doc-1",
+      "start": "2026-12-05T15:00:00-05:00",
+      "end": "2026-12-05T15:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1035",
+      "key": "slot-doc-1-20261205T1530",
+      "doctor": "doc-1",
+      "start": "2026-12-05T15:30:00-05:00",
+      "end": "2026-12-05T16:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1036",
+      "key": "slot-doc-1-20261205T1600",
+      "doctor": "doc-1",
+      "start": "2026-12-05T16:00:00-05:00",
+      "end": "2026-12-05T16:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1037",
+      "key": "slot-doc-1-20261205T1630",
+      "doctor": "doc-1",
+      "start": "2026-12-05T16:30:00-05:00",
+      "end": "2026-12-05T17:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1038",
+      "key": "slot-doc-2-20261204T0900",
+      "doctor": "doc-2",
+      "start": "2026-12-04T09:00:00-05:00",
+      "end": "2026-12-04T09:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1039",
+      "key": "slot-doc-2-20261204T0930",
+      "doctor": "doc-2",
+      "start": "2026-12-04T09:30:00-05:00",
+      "end": "2026-12-04T10:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1040",
+      "key": "slot-doc-2-20261204T1000",
+      "doctor": "doc-2",
+      "start": "2026-12-04T10:00:00-05:00",
+      "end": "2026-12-04T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1041",
+      "key": "slot-doc-2-20261204T1030",
+      "doctor": "doc-2",
+      "start": "2026-12-04T10:30:00-05:00",
+      "end": "2026-12-04T11:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1042",
+      "key": "slot-doc-2-20261204T1100",
+      "doctor": "doc-2",
+      "start": "2026-12-04T11:00:00-05:00",
+      "end": "2026-12-04T11:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1043",
+      "key": "slot-doc-2-20261204T1130",
+      "doctor": "doc-2",
+      "start": "2026-12-04T11:30:00-05:00",
+      "end": "2026-12-04T12:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1044",
+      "key": "slot-doc-2-20261204T1200",
+      "doctor": "doc-2",
+      "start": "2026-12-04T12:00:00-05:00",
+      "end": "2026-12-04T12:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1045",
+      "key": "slot-doc-2-20261204T1230",
+      "doctor": "doc-2",
+      "start": "2026-12-04T12:30:00-05:00",
+      "end": "2026-12-04T13:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1046",
+      "key": "slot-doc-2-20261204T1300",
+      "doctor": "doc-2",
+      "start": "2026-12-04T13:00:00-05:00",
+      "end": "2026-12-04T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1047",
+      "key": "slot-doc-2-20261204T1330",
+      "doctor": "doc-2",
+      "start": "2026-12-04T13:30:00-05:00",
+      "end": "2026-12-04T14:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1048",
+      "key": "slot-doc-2-20261204T1400",
+      "doctor": "doc-2",
+      "start": "2026-12-04T14:00:00-05:00",
+      "end": "2026-12-04T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1049",
+      "key": "slot-doc-2-20261204T1430",
+      "doctor": "doc-2",
+      "start": "2026-12-04T14:30:00-05:00",
+      "end": "2026-12-04T15:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1050",
+      "key": "slot-doc-2-20261204T1500",
+      "doctor": "doc-2",
+      "start": "2026-12-04T15:00:00-05:00",
+      "end": "2026-12-04T15:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1051",
+      "key": "slot-doc-2-20261204T1530",
+      "doctor": "doc-2",
+      "start": "2026-12-04T15:30:00-05:00",
+      "end": "2026-12-04T16:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1052",
+      "key": "slot-doc-2-20261204T1600",
+      "doctor": "doc-2",
+      "start": "2026-12-04T16:00:00-05:00",
+      "end": "2026-12-04T16:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1053",
+      "key": "slot-doc-2-20261204T1630",
+      "doctor": "doc-2",
+      "start": "2026-12-04T16:30:00-05:00",
+      "end": "2026-12-04T17:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1054",
+      "key": "slot-doc-2-20261205T0900",
+      "doctor": "doc-2",
+      "start": "2026-12-05T09:00:00-05:00",
+      "end": "2026-12-05T09:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1055",
+      "key": "slot-doc-2-20261205T0930",
+      "doctor": "doc-2",
+      "start": "2026-12-05T09:30:00-05:00",
+      "end": "2026-12-05T10:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1056",
+      "key": "slot-doc-2-20261205T1000",
+      "doctor": "doc-2",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1057",
+      "key": "slot-doc-2-20261205T1030",
+      "doctor": "doc-2",
+      "start": "2026-12-05T10:30:00-05:00",
+      "end": "2026-12-05T11:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1058",
+      "key": "slot-doc-2-20261205T1100",
+      "doctor": "doc-2",
+      "start": "2026-12-05T11:00:00-05:00",
+      "end": "2026-12-05T11:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1059",
+      "key": "slot-doc-2-20261205T1130",
+      "doctor": "doc-2",
+      "start": "2026-12-05T11:30:00-05:00",
+      "end": "2026-12-05T12:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1060",
+      "key": "slot-doc-2-20261205T1200",
+      "doctor": "doc-2",
+      "start": "2026-12-05T12:00:00-05:00",
+      "end": "2026-12-05T12:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1061",
+      "key": "slot-doc-2-20261205T1230",
+      "doctor": "doc-2",
+      "start": "2026-12-05T12:30:00-05:00",
+      "end": "2026-12-05T13:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1062",
+      "key": "slot-doc-2-20261205T1300",
+      "doctor": "doc-2",
+      "start": "2026-12-05T13:00:00-05:00",
+      "end": "2026-12-05T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1063",
+      "key": "slot-doc-2-20261205T1330",
+      "doctor": "doc-2",
+      "start": "2026-12-05T13:30:00-05:00",
+      "end": "2026-12-05T14:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1064",
+      "key": "slot-doc-2-20261205T1400",
+      "doctor": "doc-2",
+      "start": "2026-12-05T14:00:00-05:00",
+      "end": "2026-12-05T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1065",
+      "key": "slot-doc-2-20261205T1430",
+      "doctor": "doc-2",
+      "start": "2026-12-05T14:30:00-05:00",
+      "end": "2026-12-05T15:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1066",
+      "key": "slot-doc-2-20261205T1500",
+      "doctor": "doc-2",
+      "start": "2026-12-05T15:00:00-05:00",
+      "end": "2026-12-05T15:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1067",
+      "key": "slot-doc-2-20261205T1530",
+      "doctor": "doc-2",
+      "start": "2026-12-05T15:30:00-05:00",
+      "end": "2026-12-05T16:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1068",
+      "key": "slot-doc-2-20261205T1600",
+      "doctor": "doc-2",
+      "start": "2026-12-05T16:00:00-05:00",
+      "end": "2026-12-05T16:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1069",
+      "key": "slot-doc-2-20261205T1630",
+      "doctor": "doc-2",
+      "start": "2026-12-05T16:30:00-05:00",
+      "end": "2026-12-05T17:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1070",
+      "key": "slot-doc-3-20261204T0900",
+      "doctor": "doc-3",
+      "start": "2026-12-04T09:00:00-05:00",
+      "end": "2026-12-04T09:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1071",
+      "key": "slot-doc-3-20261204T0930",
+      "doctor": "doc-3",
+      "start": "2026-12-04T09:30:00-05:00",
+      "end": "2026-12-04T10:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1072",
+      "key": "slot-doc-3-20261204T1000",
+      "doctor": "doc-3",
+      "start": "2026-12-04T10:00:00-05:00",
+      "end": "2026-12-04T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1073",
+      "key": "slot-doc-3-20261204T1030",
+      "doctor": "doc-3",
+      "start": "2026-12-04T10:30:00-05:00",
+      "end": "2026-12-04T11:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1074",
+      "key": "slot-doc-3-20261204T1100",
+      "doctor": "doc-3",
+      "start": "2026-12-04T11:00:00-05:00",
+      "end": "2026-12-04T11:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1075",
+      "key": "slot-doc-3-20261204T1130",
+      "doctor": "doc-3",
+      "start": "2026-12-04T11:30:00-05:00",
+      "end": "2026-12-04T12:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1076",
+      "key": "slot-doc-3-20261204T1200",
+      "doctor": "doc-3",
+      "start": "2026-12-04T12:00:00-05:00",
+      "end": "2026-12-04T12:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1077",
+      "key": "slot-doc-3-20261204T1230",
+      "doctor": "doc-3",
+      "start": "2026-12-04T12:30:00-05:00",
+      "end": "2026-12-04T13:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1078",
+      "key": "slot-doc-3-20261204T1300",
+      "doctor": "doc-3",
+      "start": "2026-12-04T13:00:00-05:00",
+      "end": "2026-12-04T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1079",
+      "key": "slot-doc-3-20261204T1330",
+      "doctor": "doc-3",
+      "start": "2026-12-04T13:30:00-05:00",
+      "end": "2026-12-04T14:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1080",
+      "key": "slot-doc-3-20261204T1400",
+      "doctor": "doc-3",
+      "start": "2026-12-04T14:00:00-05:00",
+      "end": "2026-12-04T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1081",
+      "key": "slot-doc-3-20261204T1430",
+      "doctor": "doc-3",
+      "start": "2026-12-04T14:30:00-05:00",
+      "end": "2026-12-04T15:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1082",
+      "key": "slot-doc-3-20261204T1500",
+      "doctor": "doc-3",
+      "start": "2026-12-04T15:00:00-05:00",
+      "end": "2026-12-04T15:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1083",
+      "key": "slot-doc-3-20261204T1530",
+      "doctor": "doc-3",
+      "start": "2026-12-04T15:30:00-05:00",
+      "end": "2026-12-04T16:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1084",
+      "key": "slot-doc-3-20261204T1600",
+      "doctor": "doc-3",
+      "start": "2026-12-04T16:00:00-05:00",
+      "end": "2026-12-04T16:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1085",
+      "key": "slot-doc-3-20261204T1630",
+      "doctor": "doc-3",
+      "start": "2026-12-04T16:30:00-05:00",
+      "end": "2026-12-04T17:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1086",
+      "key": "slot-doc-3-20261205T0900",
+      "doctor": "doc-3",
+      "start": "2026-12-05T09:00:00-05:00",
+      "end": "2026-12-05T09:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1087",
+      "key": "slot-doc-3-20261205T0930",
+      "doctor": "doc-3",
+      "start": "2026-12-05T09:30:00-05:00",
+      "end": "2026-12-05T10:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1088",
+      "key": "slot-doc-3-20261205T1000",
+      "doctor": "doc-3",
+      "start": "2026-12-05T10:00:00-05:00",
+      "end": "2026-12-05T10:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1089",
+      "key": "slot-doc-3-20261205T1030",
+      "doctor": "doc-3",
+      "start": "2026-12-05T10:30:00-05:00",
+      "end": "2026-12-05T11:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1090",
+      "key": "slot-doc-3-20261205T1100",
+      "doctor": "doc-3",
+      "start": "2026-12-05T11:00:00-05:00",
+      "end": "2026-12-05T11:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1091",
+      "key": "slot-doc-3-20261205T1130",
+      "doctor": "doc-3",
+      "start": "2026-12-05T11:30:00-05:00",
+      "end": "2026-12-05T12:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1092",
+      "key": "slot-doc-3-20261205T1200",
+      "doctor": "doc-3",
+      "start": "2026-12-05T12:00:00-05:00",
+      "end": "2026-12-05T12:30:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1093",
+      "key": "slot-doc-3-20261205T1230",
+      "doctor": "doc-3",
+      "start": "2026-12-05T12:30:00-05:00",
+      "end": "2026-12-05T13:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1094",
+      "key": "slot-doc-3-20261205T1300",
+      "doctor": "doc-3",
+      "start": "2026-12-05T13:00:00-05:00",
+      "end": "2026-12-05T13:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1095",
+      "key": "slot-doc-3-20261205T1330",
+      "doctor": "doc-3",
+      "start": "2026-12-05T13:30:00-05:00",
+      "end": "2026-12-05T14:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1096",
+      "key": "slot-doc-3-20261205T1400",
+      "doctor": "doc-3",
+      "start": "2026-12-05T14:00:00-05:00",
+      "end": "2026-12-05T14:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1097",
+      "key": "slot-doc-3-20261205T1430",
+      "doctor": "doc-3",
+      "start": "2026-12-05T14:30:00-05:00",
+      "end": "2026-12-05T15:00:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1098",
+      "key": "slot-doc-3-20261205T1500",
+      "doctor": "doc-3",
+      "start": "2026-12-05T15:00:00-05:00",
+      "end": "2026-12-05T15:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1099",
+      "key": "slot-doc-3-20261205T1530",
+      "doctor": "doc-3",
+      "start": "2026-12-05T15:30:00-05:00",
+      "end": "2026-12-05T16:00:00-05:00",
+      "status": "busy"
+    },
+    {
+      "slot_id": "1100",
+      "key": "slot-doc-3-20261205T1600",
+      "doctor": "doc-3",
+      "start": "2026-12-05T16:00:00-05:00",
+      "end": "2026-12-05T16:30:00-05:00",
+      "status": "free"
+    },
+    {
+      "slot_id": "1101",
+      "key": "slot-doc-3-20261205T1630",
+      "doctor": "doc-3",
+      "start": "2026-12-05T16:30:00-05:00",
+      "end": "2026-12-05T17:00:00-05:00",
+      "status": "busy"
+    }
+  ],
+  "appointments": [
+    {
+      "appointment_id": "1132",
+      "slot_id": "1087",
+      "patient_mrn": "MRN-1008"
+    },
+    {
+      "appointment_id": "1133",
+      "slot_id": "1020",
+      "patient_mrn": "MRN-1015"
+    },
+    {
+      "appointment_id": "1134",
+      "slot_id": "1009",
+      "patient_mrn": "MRN-1019"
+    },
+    {
+      "appointment_id": "1135",
+      "slot_id": "1041",
+      "patient_mrn": "MRN-1009"
+    },
+    {
+      "appointment_id": "1136",
+      "slot_id": "1037",
+      "patient_mrn": "MRN-1026"
+    },
+    {
+      "appointment_id": "1137",
+      "slot_id": "1034",
+      "patient_mrn": "MRN-1028"
+    },
+    {
+      "appointment_id": "1138",
+      "slot_id": "1023",
+      "patient_mrn": "MRN-1001"
+    },
+    {
+      "appointment_id": "1139",
+      "slot_id": "1019",
+      "patient_mrn": "MRN-1025"
+    },
+    {
+      "appointment_id": "1140",
+      "slot_id": "1092",
+      "patient_mrn": "MRN-1026"
+    },
+    {
+      "appointment_id": "1141",
+      "slot_id": "1075",
+      "patient_mrn": "MRN-1006"
+    },
+    {
+      "appointment_id": "1142",
+      "slot_id": "1017",
+      "patient_mrn": "MRN-1023"
+    },
+    {
+      "appointment_id": "1143",
+      "slot_id": "1081",
+      "patient_mrn": "MRN-1014"
+    },
+    {
+      "appointment_id": "1144",
+      "slot_id": "1060",
+      "patient_mrn": "MRN-1011"
+    },
+    {
+      "appointment_id": "1145",
+      "slot_id": "1010",
+      "patient_mrn": "MRN-1009"
+    },
+    {
+      "appointment_id": "1146",
+      "slot_id": "1099",
+      "patient_mrn": "MRN-1005"
+    },
+    {
+      "appointment_id": "1147",
+      "slot_id": "1091",
+      "patient_mrn": "MRN-1007"
+    },
+    {
+      "appointment_id": "1148",
+      "slot_id": "1033",
+      "patient_mrn": "MRN-1025"
+    },
+    {
+      "appointment_id": "1149",
+      "slot_id": "1035",
+      "patient_mrn": "MRN-1011"
+    },
+    {
+      "appointment_id": "1150",
+      "slot_id": "1070",
+      "patient_mrn": "MRN-1004"
+    },
+    {
+      "appointment_id": "1151",
+      "slot_id": "1101",
+      "patient_mrn": "MRN-1003"
+    },
+    {
+      "appointment_id": "1152",
+      "slot_id": "1077",
+      "patient_mrn": "MRN-1013"
+    },
+    {
+      "appointment_id": "1153",
+      "slot_id": "1031",
+      "patient_mrn": "MRN-1004"
+    },
+    {
+      "appointment_id": "1154",
+      "slot_id": "1093",
+      "patient_mrn": "MRN-1012"
+    },
+    {
+      "appointment_id": "1155",
+      "slot_id": "1059",
+      "patient_mrn": "MRN-1028"
+    }
+  ]
+}

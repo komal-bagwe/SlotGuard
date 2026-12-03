@@ -1,0 +1,48 @@
+{
+  "clinic": {
+    "timezone": "America/New_York",
+    "days_ahead": [1, 2],
+    "day_start": "09:00",
+    "day_end": "17:00",
+    "slot_minutes": 30,
+    "prebook_ratio": 0.25,
+    "random_seed": 42
+  },
+  "doctors": [
+    {"key": "doc-1", "family": "Patel", "given": "Anika", "specialty": "Family medicine"},
+    {"key": "doc-2", "family": "Okafor", "given": "Daniel", "specialty": "Pediatrics"},
+    {"key": "doc-3", "family": "Kim", "given": "Grace", "specialty": "Dermatology"}
+  ],
+  "patients": [
+    {"mrn": "MRN-1001", "family": "Lopez", "given": "Maria", "gender": "female", "birthDate": "1985-03-03", "phone": "555-0101"},
+    {"mrn": "MRN-1002", "family": "Lopez", "given": "Maria", "gender": "female", "birthDate": "1985-03-03", "phone": "555-0102"},
+    {"mrn": "MRN-1003", "family": "Chen", "given": "Wei", "gender": "male", "birthDate": "1979-11-21", "phone": "555-0103"},
+    {"mrn": "MRN-1004", "family": "Johnson", "given": "Aaliyah", "gender": "female", "birthDate": "1992-06-14", "phone": "555-0104"},
+    {"mrn": "MRN-1005", "family": "Smith", "given": "James", "gender": "male", "birthDate": "1968-02-09", "phone": "555-0105"},
+    {"mrn": "MRN-1006", "family": "Garcia", "given": "Sofia", "gender": "female", "birthDate": "2001-09-30", "phone": "555-0106"},
+    {"mrn": "MRN-1007", "family": "Nguyen", "given": "Minh", "gender": "male", "birthDate": "1988-12-05", "phone": "555-0107"},
+    {"mrn": "MRN-1008", "family": "Brown", "given": "Olivia", "gender": "female", "birthDate": "1975-04-18", "phone": "555-0108"},
+    {"mrn": "MRN-1009", "family": "Singh", "given": "Arjun", "gender": "male", "birthDate": "1995-07-22", "phone": "555-0109"},
+    {"mrn": "MRN-1010", "family": "Williams", "given": "Emma", "gender": "female", "birthDate": "1983-10-11", "phone": "555-0110"},
+    {"mrn": "MRN-1011", "family": "Davis", "given": "Michael", "gender": "male", "birthDate": "1959-01-27", "phone": "555-0111"},
+    {"mrn": "MRN-1012", "family": "Rodriguez", "given": "Lucia", "gender": "female", "birthDate": "1990-08-08", "phone": "555-0112"},
+    {"mrn": "MRN-1013", "family": "Ali", "given": "Omar", "gender": "male", "birthDate": "1987-03-15", "phone": "555-0113"},
+    {"mrn": "MRN-1014", "family": "Miller", "given": "Ava", "gender": "female", "birthDate": "2005-05-02", "phone": "555-0114"},
+    {"mrn": "MRN-1015", "family": "Wilson", "given": "Ethan", "gender": "male", "birthDate": "1972-12-19", "phone": "555-0115"},
+    {"mrn": "MRN-1016", "family": "Moore", "given": "Chloe", "gender": "female", "birthDate": "1998-02-25", "phone": "555-0116"},
+    {"mrn": "MRN-1017", "family": "Taylor", "given": "Noah", "gender": "male", "birthDate": "1965-06-30", "phone": "555-0117"},
+    {"mrn": "MRN-1018", "family": "Anderson", "given": "Mia", "gender": "female", "birthDate": "1981-09-09", "phone": "555-0118"},
+    {"mrn": "MRN-1019", "family": "Thomas", "given": "Liam", "gender": "male", "birthDate": "1993-11-03", "phone": "555-0119"},
+    {"mrn": "MRN-1020", "family": "Jackson", "given": "Zoe", "gender": "female", "birthDate": "1977-07-07", "phone": "555-0120"},
+    {"mrn": "MRN-1021", "family": "White", "given": "Lucas", "gender": "male", "birthDate": "2000-01-16", "phone": "555-0121"},
+    {"mrn": "MRN-1022", "family": "Harris", "given": "Grace", "gender": "female", "birthDate": "1969-10-24", "phone": "555-0122"},
+    {"mrn": "MRN-1023", "family": "Martin", "given": "Daniel", "gender": "male", "birthDate": "1984-04-04", "phone": "555-0123"},
+    {"mrn": "MRN-1024", "family": "Thompson", "given": "Isabella", "gender": "female", "birthDate": "1996-03-28", "phone": "555-0124"},
+    {"mrn": "MRN-1025", "family": "Martinez", "given": "Diego", "gender": "male", "birthDate": "1989-08-19", "phone": "555-0125"},
+    {"mrn": "MRN-1026", "family": "Robinson", "given": "Hannah", "gender": "female", "birthDate": "1974-12-12", "phone": "555-0126"},
+    {"mrn": "MRN-1027", "family": "Clark", "given": "Benjamin", "gender": "male", "birthDate": "1962-05-21", "phone": "555-0127"},
+    {"mrn": "MRN-1028", "family": "Lewis", "given": "Priya", "gender": "female", "birthDate": "1991-01-30", "phone": "555-0128"},
+    {"mrn": "MRN-1029", "family": "Walker", "given": "Samuel", "gender": "male", "birthDate": "2003-06-06", "phone": "555-0129"},
+    {"mrn": "MRN-1030", "family": "Hall", "given": "Fatima", "gender": "female", "birthDate": "1986-09-17", "phone": "555-0130"}
+  ]
+}
